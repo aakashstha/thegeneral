@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The General Café — Coffee, Brunch &amp; Good Times. Located at 161 Mitchell Street, Larrakeyah, Darwin, Australia." />
+  <title>The General Café | 161 Mitchell Street, Darwin</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== PAGE LOADER ========== -->
+  <div class="loader" id="loader">
+    <img src="images/logo.png" alt="The General Café" class="loader__logo"
+         onerror="this.style.display='none'" />
+    <div class="loader__ring"></div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#home" class="nav__logo">
+        <img src="images/logo.png" alt="The General Café"
+             class="nav__logo-img"
+             onerror="this.src='images/logo.svg'" />
+      </a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home"    class="nav__link">Home</a></li>
+        <li><a href="#about"   class="nav__link">About</a></li>
+        <li><a href="#menu"    class="nav__link">Menu</a></li>
+        <li><a href="#gallery" class="nav__link">Gallery</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#reserve" class="nav__link nav__link--cta">Reserve</a></li>
+      </ul>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="hero__overlay"></div>
+      <div class="hero__content fade-in">
+        <p class="hero__eyebrow">161 Mitchell Street · Larrakeyah, Darwin</p>
+        <h1 class="hero__title">The General Café</h1>
+        <p class="hero__subtitle">Coffee. Brunch. Good Times.</p>
+        <a href="#menu" class="btn btn--primary">View Menu</a>
+      </div>
+      <div class="hero__scroll-indicator">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section__header fade-in">
+          <p class="section__eyebrow">Our Story</p>
+          <h2 class="section__title">Where Every Cup Tells a Story</h2>
+        </div>
+        <div class="about__body fade-in">
+          <div class="about__text">
+            <p>
+              Nestled in the heart of Mitchell Street, The General Café was born from a simple belief:
+              that great coffee and honest food should feel like coming home. We opened our doors to
+              Darwin's ever-growing community of creators, travellers, and locals who demanded something
+              a little more considered.
+            </p>
+            <p>
+              We source single-origin beans from small-batch roasters, pair them with a seasonal brunch
+              menu built around local produce, and serve everything in a space designed to slow you down —
+              even just for a moment.
+            </p>
+            <p>
+              Pull up a chair. You're among friends.
+            </p>
+          </div>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__number">2019</span>
+              <span class="stat__label">Est.</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">100%</span>
+              <span class="stat__label">Single Origin</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">∞</span>
+              <span class="stat__label">Good Vibes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MENU ========== -->
+    <section class="menu section section--dark" id="menu">
+      <div class="container">
+        <div class="section__header fade-in">
+          <p class="section__eyebrow">What We Serve</p>
+          <h2 class="section__title">Our Menu</h2>
+        </div>
+
+        <!-- Menu tabs -->
+        <div class="menu__tabs fade-in" role="tablist" aria-label="Menu categories">
+          <button class="menu__tab menu__tab--active" data-category="starters" role="tab" aria-selected="true">Starters</button>
+          <button class="menu__tab" data-category="mains"    role="tab" aria-selected="false">Mains</button>
+          <button class="menu__tab" data-category="drinks"   role="tab" aria-selected="false">Drinks</button>
+        </div>
+
+        <!-- Starters -->
+        <div class="menu__grid" id="starters">
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1541014741259-de529411b96a?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Sourdough Toast</h3>
+                <span class="menu-card__price">$8</span>
+              </div>
+              <p class="menu-card__desc">House-baked sourdough, cultured butter, sea salt flakes.</p>
+            </div>
+          </article>
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Smashed Avo</h3>
+                <span class="menu-card__price">$14</span>
+              </div>
+              <p class="menu-card__desc">Avocado, dukkah, cherry tomatoes, feta, lemon oil.</p>
+            </div>
+          </article>
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Granola Bowl</h3>
+                <span class="menu-card__price">$13</span>
+              </div>
+              <p class="menu-card__desc">House granola, coconut yoghurt, seasonal fruit, honey.</p>
+            </div>
+          </article>
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Bruschetta</h3>
+                <span class="menu-card__price">$12</span>
+              </div>
+              <p class="menu-card__desc">Heirloom tomatoes, basil oil, aged balsamic, ciabatta.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Mains -->
+        <div class="menu__grid menu__grid--hidden" id="mains">
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Big Brekkie</h3>
+                <span class="menu-card__price">$24</span>
+              </div>
+              <p class="menu-card__desc">Two eggs any style, bacon, halloumi, hash, toast, mushroom, spinach.</p>
+            </div>
+          </article>
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Eggs Benedict</h3>
+                <span class="menu-card__price">$20</span>
+              </div>
+              <p class="menu-card__desc">Poached eggs, smoked salmon, hollandaise, toasted muffin.</p>
+            </div>
+          </article>
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1607532941433-304659e8198a?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Ricotta Hotcakes</h3>
+                <span class="menu-card__price">$19</span>
+              </div>
+              <p class="menu-card__desc">Fluffy ricotta stack, whipped butter, berry compote, maple.</p>
+            </div>
+          </article>
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Harvest Bowl</h3>
+                <span class="menu-card__price">$22</span>
+              </div>
+              <p class="menu-card__desc">Quinoa, roasted veg, poached egg, tahini dressing, seeds.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu__grid menu__grid--hidden" id="drinks">
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Single Origin Espresso</h3>
+                <span class="menu-card__price">$4.5</span>
+              </div>
+              <p class="menu-card__desc">Rotating single-origin, pulled tight. Ask your barista what's on.</p>
+            </div>
+          </article>
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Oat Flat White</h3>
+                <span class="menu-card__price">$6</span>
+              </div>
+              <p class="menu-card__desc">Our house blend, silky oat milk, velvety microfoam.</p>
+            </div>
+          </article>
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Matcha Latte</h3>
+                <span class="menu-card__price">$6.5</span>
+              </div>
+              <p class="menu-card__desc">Ceremonial grade matcha, steamed oat milk, touch of honey.</p>
+            </div>
+          </article>
+          <article class="menu-card fade-in">
+            <div class="menu-card__image" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80')"></div>
+            <div class="menu-card__body">
+              <div class="menu-card__header">
+                <h3 class="menu-card__name">Cold Brew Tonic</h3>
+                <span class="menu-card__price">$7</span>
+              </div>
+              <p class="menu-card__desc">24-hour cold brew, premium tonic, orange peel, ice.</p>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section__header fade-in">
+          <p class="section__eyebrow">The Vibe</p>
+          <h2 class="section__title">Gallery</h2>
+        </div>
+      </div>
+      <div class="gallery__grid fade-in">
+        <!-- Real photos from The General, Larrakeyah -->
+        <div class="gallery__item gallery__item--tall">
+          <img src="https://img02.restaurantguru.com/ca40-The-General-Larrakeyah-food.jpg" alt="Food at The General Darwin" loading="lazy" />
+          <div class="gallery__overlay"><span>From the Kitchen</span></div>
+        </div>
+        <div class="gallery__item">
+          <img src="https://img02.restaurantguru.com/ca33-Cafe-The-General-food.jpg" alt="Café food at The General" loading="lazy" />
+          <div class="gallery__overlay"><span>Fresh &amp; Local</span></div>
+        </div>
+        <div class="gallery__item">
+          <img src="https://img02.restaurantguru.com/c7b6-Cafe-The-General-meals.jpg" alt="Meals at The General Darwin" loading="lazy" />
+          <div class="gallery__overlay"><span>Daily Specials</span></div>
+        </div>
+        <div class="gallery__item gallery__item--wide">
+          <img src="https://img02.restaurantguru.com/cc8f-The-General-The-General-dishes.jpg" alt="Dishes at The General" loading="lazy" />
+          <div class="gallery__overlay"><span>House Favourites</span></div>
+        </div>
+        <div class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80" alt="Single origin espresso" loading="lazy" />
+          <div class="gallery__overlay"><span>Single Origin</span></div>
+        </div>
+        <div class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80" alt="Flat white coffee" loading="lazy" />
+          <div class="gallery__overlay"><span>Flat White</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RESERVATION ========== -->
+    <section class="reserve section section--dark" id="reserve">
+      <div class="container">
+        <div class="section__header fade-in">
+          <p class="section__eyebrow">Book a Table</p>
+          <h2 class="section__title">Make a Reservation</h2>
+        </div>
+
+        <form class="reserve__form fade-in" id="reservationForm" novalidate>
+          <div class="form__row">
+            <div class="form__group">
+              <label class="form__label" for="resName">Full Name</label>
+              <input class="form__input" type="text" id="resName" name="name" placeholder="Jane Smith" autocomplete="name" />
+              <span class="form__error" id="nameError"></span>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="resEmail">Email Address</label>
+              <input class="form__input" type="email" id="resEmail" name="email" placeholder="jane@example.com" autocomplete="email" />
+              <span class="form__error" id="emailError"></span>
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label class="form__label" for="resDate">Preferred Date</label>
+              <input class="form__input" type="date" id="resDate" name="date" />
+              <span class="form__error" id="dateError"></span>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="resTime">Preferred Time</label>
+              <select class="form__input form__select" id="resTime" name="time">
+                <option value="">Select a time</option>
+                <option value="07:00">7:00 AM</option>
+                <option value="07:30">7:30 AM</option>
+                <option value="08:00">8:00 AM</option>
+                <option value="08:30">8:30 AM</option>
+                <option value="09:00">9:00 AM</option>
+                <option value="09:30">9:30 AM</option>
+                <option value="10:00">10:00 AM</option>
+                <option value="10:30">10:30 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="11:30">11:30 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="12:30">12:30 PM</option>
+                <option value="13:00">1:00 PM</option>
+                <option value="13:30">1:30 PM</option>
+                <option value="14:00">2:00 PM</option>
+              </select>
+              <span class="form__error" id="timeError"></span>
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label class="form__label" for="resGuests">Number of Guests</label>
+              <select class="form__input form__select" id="resGuests" name="guests">
+                <option value="">Select guests</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5">5 People</option>
+                <option value="6">6 People</option>
+                <option value="7+">7+ People (please call)</option>
+              </select>
+              <span class="form__error" id="guestsError"></span>
+            </div>
+            <div class="form__group form__group--align-end">
+              <button type="submit" class="btn btn--primary btn--full">Confirm Reservation</button>
+            </div>
+          </div>
+
+          <div class="form__success" id="formSuccess" hidden>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p>Reservation request received! We'll confirm via email shortly.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section__header fade-in">
+          <p class="section__eyebrow">Find Us</p>
+          <h2 class="section__title">Get in Touch</h2>
+        </div>
+
+        <div class="contact__grid fade-in">
+          <div class="contact__info">
+            <div class="contact__block">
+              <div class="contact__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="contact__label">Address</h4>
+                <p class="contact__value">161 Mitchell Street, Larrakeyah<br />Darwin NT 0820, Australia</p>
+              </div>
+            </div>
+
+            <div class="contact__block">
+              <div class="contact__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="contact__label">Phone</h4>
+                <p class="contact__value"><a href="tel:+61800000000">+61 8 0000 0000</a></p>
+              </div>
+            </div>
+
+            <div class="contact__block">
+              <div class="contact__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" fill="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="contact__label">Opening Hours</h4>
+                <table class="hours__table">
+                  <tr><td>Mon – Tue</td><td class="hours__closed">Closed</td></tr>
+                  <tr><td>Wed – Fri</td><td>7:00 AM – 3:00 PM</td></tr>
+                  <tr><td>Saturday</td><td>7:00 AM – 2:00 PM</td></tr>
+                  <tr><td>Sunday</td><td class="hours__closed">Closed</td></tr>
+                </table>
+              </div>
+            </div>
+
+            <div class="contact__block">
+              <div class="contact__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="contact__label">Email</h4>
+                <p class="contact__value"><a href="mailto:hello@thegeneralcafe.com.au">hello@thegeneralcafe.com.au</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__map">
+            <iframe
+              title="The General Café location on Google Maps"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.8!2d130.83587!3d-12.46486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2cc0a13b9b5c6b3d%3A0x0!2s161+Mitchell+St%2C+Larrakeyah+NT+0820%2C+Australia!5e0!3m2!1sen!2sau!4v1700000000000"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo">
+            <img src="images/logo.png" alt="The General Café logo"
+                 class="footer__logo-img"
+                 onerror="this.src='images/logo.svg'" />
+          </a>
+          <p class="footer__tagline">Coffee. Brunch. Good Times.<br />161 Mitchell Street, Larrakeyah, Darwin.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <h4 class="footer__nav-title">Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reserve">Reserve</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer__social">
+          <h4 class="footer__nav-title">Follow Us</h4>
+          <div class="footer__social-links">
+            <a href="https://www.instagram.com/thegeneralnt/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="2"/>
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="TikTok">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> The General Café. All rights reserved.</p>
+        <p>Designed with care in Darwin, NT.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

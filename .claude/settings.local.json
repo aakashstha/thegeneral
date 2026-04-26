@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "WebFetch(domain:www.instagram.com)",
+      "WebSearch",
+      "WebFetch(domain:the-general-1.wheree.com)",
+      "WebFetch(domain:restaurantguru.com)",
+      "WebFetch(domain:www.agfg.com.au)",
+      "WebFetch(domain:img02.restaurantguru.com)",
+      "WebFetch(domain:wearelocals.com.au)",
+      "WebFetch(domain:www.facebook.com)",
+      "WebFetch(domain:www.pixwox.com)",
+      "WebFetch(domain:www.picnob.com)",
+      "WebFetch(domain:imginn.com)",
+      "WebFetch(domain:instagrammernews.com)",
+      "WebFetch(domain:www.whatsmyname.app)",
+      "WebFetch(domain:igram.world)"
+    ]
+  }
+}
